@@ -8,9 +8,7 @@
 **And when the photo can't be trusted — blurry, dusty, sand, not a leaf — it says so instead of guessing.**
 
 <p>
-  <!-- Uncomment and replace with your Render URL after deploying:
-  <a href="https://your-app-name.onrender.com/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-online-2f8a4e?style=for-the-badge&logo=render&logoColor=white"></a>
-  -->
+  <a href="https://plant-disease-detection-e66g.onrender.com/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-online-2f8a4e?style=for-the-badge&logo=render&logoColor=white"></a>
   <a href="docs/results.md"><img alt="Lab test accuracy 99.74%" src="https://img.shields.io/badge/lab%20accuracy-99.74%25-16432a?style=for-the-badge"></a>
   <a href="docs/results.md#accuracy-on-real-photographs"><img alt="Real-photo accuracy 74%, top-3 93%" src="https://img.shields.io/badge/real%20photos-74%25%20%C2%B7%20top--3%2093%25-2f8a4e?style=for-the-badge"></a>
   <a href="docs/results.md#per-class-accuracy-deployed-model"><img alt="38 classes, 14 crops" src="https://img.shields.io/badge/classes-38%20%C2%B7%2014%20crops-1f5c38?style=for-the-badge"></a>
@@ -26,14 +24,14 @@
   <img alt="Docker" src="https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white">
 </p>
 
-**[▶ Deploy your own live demo](#deploying-to-render)** ·
+**[▶ Try it live](https://plant-disease-detection-e66g.onrender.com/)** ·
 [Results](docs/results.md) ·
 [How it works](#architecture) ·
 [Quick start](#quick-start) ·
 [Ablation study](docs/ablation_study.md) ·
 [Viva Q&A](docs/viva_questions.md)
 
-<sub>Deploy on Render's free tier using the included <code>render.yaml</code> blueprint — add your live URL above once deployed.</sub>
+<sub>The free host sleeps when idle — the first visit can take ~1 minute to wake up.</sub>
 
 </div>
 
